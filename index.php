@@ -5,7 +5,7 @@ $plants = $pdo->query('SELECT id, plant_name, variety, growing_area, quantity FR
 
 page_start('Seedling Inventory');
 ?>
-<h2>Seedling Inventory</h2>
+<h2>Seedling Inventory Sean</h2>
 <p><a href="create.php">Add New</a></p>
 
 <?php if (count($plants) === 0): ?>
